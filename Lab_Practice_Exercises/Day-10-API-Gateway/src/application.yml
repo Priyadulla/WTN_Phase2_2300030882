@@ -1,0 +1,17 @@
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: student
+          uri: lb://student-service
+          predicates: [Path=/api/students/**]
+          filters: [StripPrefix=1]
+        - id: course
+          uri: lb://course-service
+          predicates: [Path=/api/courses/**]
+          filters: [StripPrefix=1]
+        - id: marks
+          uri: lb://marks-service
+          predicates: [Path=/api/marks/**]
+          filters: [StripPrefix=1]
+# Newer releases use spring.cloud.gateway.server.webflux.routes
