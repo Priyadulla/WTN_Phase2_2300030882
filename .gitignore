@@ -1,0 +1,11 @@
+target/
+*.class
+node_modules/
+dist/
+build/
+.angular/
+.env
+.idea/
+.vscode/
+*.log
+.DS_Store
